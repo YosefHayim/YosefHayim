@@ -1,28 +1,27 @@
 # Hi, I'm Yosef
 
-Welcome, and thanks for stopping by. I'm an x10 AI-native developer based in Tel Aviv. I work side by side with AI agents every day, and I build the tools that make that work better: agent tooling, MCP servers, and full-stack TypeScript apps for web and mobile.
+Software engineer based in Tel Aviv. I build mobile apps, web platforms and the backends behind them, and I maintain open source tools for developers.
 
-Whether you have a project in mind, want to build something open source together, or are looking for a speaker, I'd love to hear from you.
+[Website](https://yosefhayim.dev) · [LinkedIn](https://www.linkedin.com/in/yosef-hayim-sabag) · [Email](mailto:info@yosefhayim.dev)
 
-[Website](https://yosefhayimsabag.com) · [LinkedIn](https://www.linkedin.com/in/yosef-hayim-sabag) · [Email](mailto:yosefisabag@gmail.com)
+## Open source
 
-## Work with me
+- [ebay-mcp](https://github.com/YosefHayim/ebay-mcp): connects AI assistants to the eBay seller APIs. Runs locally, with your own keys.
+- [launch-store](https://github.com/YosefHayim/launch-store): builds, signs and submits Expo apps to the App Store and Google Play, with no cloud build service.
+- [mediapipe-pose](https://github.com/YosefHayim/mediapipe-pose): on-device pose landmarks for Expo and React Native, in Swift and Kotlin.
+- [ai-browser-bridge](https://github.com/YosefHayim/ai-browser-bridge): one command-line interface to ChatGPT, Claude, Gemini and other web chats.
+- [agent-session-pack](https://github.com/YosefHayim/agent-session-pack): compresses AI coding-agent history and restores it byte for byte.
+- [base-native](https://github.com/YosefHayim/base-native): React Native controls you copy into your app and own.
 
-- **Freelance:** AI agent integrations, MCP servers, React and React Native apps, Cloudflare Workers backends. Email me a short description of the project.
-- **Open source:** Issues and pull requests on my projects are welcome. I also contribute to tools I use.
-- **Talks:** Open to meetups, podcasts and conferences on building AI agent tooling and MCP servers.
-
-## Selected projects
-
-- [ebay-mcp](https://github.com/YosefHayim/ebay-mcp): MCP server that connects AI assistants to the eBay seller APIs.
-- [launch-store](https://github.com/YosefHayim/launch-store): Self-hosted EAS alternative that builds, signs and ships Expo apps to the App Store and Google Play.
-- [ai-browser-bridge](https://github.com/YosefHayim/ai-browser-bridge): macOS CLI that drives ChatGPT, Gemini and Claude web chats in Chrome, with repo tools over MCP.
-- [mediapipe-pose](https://github.com/YosefHayim/mediapipe-pose): Community module for on-device pose landmarks in Expo and React Native.
+Issues and pull requests are welcome.
 
 ## Background
 
-- Freelance AI-native developer, now
-- [Predicto](https://predicto.ai/): software engineer, 11 months
-- [Wotch](https://www.wotch.health/): internship at a clinical-workflow startup
-- Atidim, Ministry of Defense full-stack program, 2024 to 2025, graduated with excellence
-- Combat soldier, Nahal Brigade, 2018 to 2021
+- Freelance software engineer, 2026 to now
+- Software engineer at [Predicto](https://predicto.ai/), 2025 to 2026
+- Software engineer intern at [Wotch Health](https://www.wotch.health/), 2025
+- Ministry of Defense full-stack program (Atidim), graduated with excellence
+
+## Work with me
+
+Freelance projects, open source and talks: [info@yosefhayim.dev](mailto:info@yosefhayim.dev)
