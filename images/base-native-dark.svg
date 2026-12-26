@@ -22,7 +22,7 @@ text{font-family:Assistant,system-ui,sans-serif;font-weight:400}
 .after-save{animation:after-save 9s infinite}
 @keyframes after-save{0%,51%{opacity:0}54%,94%{opacity:1}98%,100%{opacity:0}}</style>
 <rect width="410" height="300" rx="26" fill="#171d29"/>
-<text class="code" x="26" y="42" font-size="14" fill="#f3f2f0"><tspan fill="#a9b0bf">$</tspan> npx base-native add switch button</text>
+<text class="code" x="26" y="42" font-size="14" fill="#f3f2f0"><tspan fill="#a9b0bf">$</tspan> npx base-native add switch</text>
 <rect x="26" y="62" width="358" height="142" rx="20" fill="#232b3b"/>
 <text class="strong" x="46" y="98" font-size="16.500" fill="#f3f2f0">Daily reminder</text>
 <text x="46" y="119" font-size="15" fill="#a9b0bf">Every morning at 7:30</text>
