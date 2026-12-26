@@ -18,29 +18,14 @@
 ## Open source
 
 <p align="center">
+  <a href="https://github.com/YosefHayim?tab=repositories&sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="images/stars-dark.svg"><img src="images/stars-light.svg" width="846" alt="The GitHub stars of all my tools, counted every day"></picture></a>
   <a href="https://github.com/YosefHayim/ebay-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ebay-mcp-dark.svg"><img src="images/ebay-mcp-light.svg" width="420" alt="ebay-mcp: connects AI assistants to the eBay seller APIs. Runs locally, with your own keys."></picture></a>
   <a href="https://github.com/YosefHayim/launch-store"><picture><source media="(prefers-color-scheme: dark)" srcset="images/launch-store-dark.svg"><img src="images/launch-store-light.svg" width="420" alt="launch-store: builds, signs and submits Expo apps to the App Store and Google Play, with no cloud build service."></picture></a>
-  <a href="https://github.com/YosefHayim/mediapipe-pose"><picture><source media="(prefers-color-scheme: dark)" srcset="images/mediapipe-pose-dark.svg"><img src="images/mediapipe-pose-light.svg" width="420" alt="mediapipe-pose: on-device pose landmarks for Expo and React Native, in Swift and Kotlin."></picture></a>
+  <a href="https://github.com/YosefHayim/mediapipe-pose"><picture><source media="(prefers-color-scheme: dark)" srcset="images/mediapipe-pose-dark.svg"><img src="images/mediapipe-pose-light.svg" width="420" alt="mediapipe-pose: on-device pose landmarks for Expo and React Native, in Swift and Kotlin. The leap is from the CMU Motion Capture Database."></picture></a>
   <a href="https://github.com/YosefHayim/ai-browser-bridge"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ai-browser-bridge-dark.svg"><img src="images/ai-browser-bridge-light.svg" width="420" alt="ai-browser-bridge: one command-line interface to ChatGPT, Claude, Gemini and other web chats."></picture></a>
   <a href="https://github.com/YosefHayim/agent-session-pack"><picture><source media="(prefers-color-scheme: dark)" srcset="images/agent-session-pack-dark.svg"><img src="images/agent-session-pack-light.svg" width="420" alt="agent-session-pack: compresses AI coding-agent history and restores it byte for byte. 13.5 GB became 2.3 GB on one machine."></picture></a>
   <a href="https://github.com/YosefHayim/base-native"><picture><source media="(prefers-color-scheme: dark)" srcset="images/base-native-dark.svg"><img src="images/base-native-light.svg" width="420" alt="base-native: React Native controls you copy into your app and own."></picture></a>
 </p>
-
-<details>
-<summary><b>Try one now</b></summary>
-
-```sh
-claude mcp add ebay -- npx -y ebay-mcp
-npm install -g launch-store
-npx expo install @yosefsabag/mediapipe-pose react-native-svg
-npm install -g ai-browser-bridge
-npx --yes agent-session-pack check
-npx base-native add button
-```
-
-The leap is a recording from the CMU Motion Capture Database. The 13.5 GB was measured on my own machine.
-
-</details>
 
 ## Background
 
